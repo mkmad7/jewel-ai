@@ -1,0 +1,51 @@
+.jewelry-viewer {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.jewelry-viewer canvas {
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+.viewer-placeholder {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.placeholder-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+  animation: float 3s ease-in-out infinite;
+}
+
+.viewer-placeholder h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  opacity: 0.8;
+}
+
+.viewer-placeholder p {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  max-width: 300px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
